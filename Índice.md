@@ -1,7 +1,7 @@
 #### Manual de organización
 
 1. Código de ética y conducta.
-    2.Honestidad.
+    2. Honestidad.
     3. Tolerancia.
     4. Eficiencia.
     5. Respeto 
