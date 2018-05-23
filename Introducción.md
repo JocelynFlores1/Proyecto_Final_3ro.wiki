@@ -1,0 +1,6 @@
+## Introducción
+
+El presente manual de organización contiene algunos aspectos importantes de Amore Room como son las funciones que integran cada una de  las áreas que integran la empresa, a partir de las atribuciones que fueron constituidas para la eficiencia tanto de la empresa como de los que laboran en la misma.
+El propósito del manual es documentar cada una de las funciones de las áreas de trabajo de la empresa para que sirva de guía para los trabajadores  que se encuentra laborando dentro de Amore Room como para el personal de nuevo ingreso, destacando los puntos más importantes de cada área así como la responsabilidad que con lleva cada una de ellas y los niveles de autoridad.
+Este manual contiene los antecedentes de la empresa así como los cambios y modificaciones que ha tenido hasta en la actualidad, las atribuciones que conforman la empresa, la misión y visión, su estructura orgánica, los niveles jerárquicos que se encuentran contenidos en el organigrama, y las funciones o actividades que ejerce cada área y el glosario de uso técnico de algunas áreas y las firmas de autorización de este documento.
+Por lo anterior este manual es de suma importancia para la empresa ya que de este documento se pueden tomar decisiones de futuros planes y proyectos que pueden ser más eficaces para la administración de la empresa y de los recursos.  
