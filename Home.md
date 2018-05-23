@@ -1,6 +1,6 @@
 Welcome to the Proyecto_Final_3ro wiki!
 
-#### Manual de organización
+## Manual de organización
 
 1. Código de ética y conducta.
      1. .    Honestidad.
@@ -20,7 +20,7 @@ Welcome to the Proyecto_Final_3ro wiki!
 11. Firmas de revisión.
 12. Firmas de autorización.
 
-# Integradora
+## Integradora
 
 1. Encuesta.
 2. Antecedentes.
