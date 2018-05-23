@@ -19,3 +19,13 @@ Welcome to the Proyecto_Final_3ro wiki!
 10. Glosario.
 11. Firmas de revisión.
 12. Firmas de autorización.
+
+# Integradora
+
+1. Encuesta.
+2. Antecedentes.
+3. Objetivo general.
+4. Objetivos específicos.
+5. Metas.
+6. Problemática.
+7. Solución
