@@ -1,4 +1,4 @@
-## Objetivos Especificos
+## Objetivos Específicos
 
 •	Proveer una mejor búsqueda de datos específicos.
 
