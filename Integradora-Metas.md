@@ -10,4 +10,4 @@
 
 * Generar una buena comunicación entre los empleados y el dueño
 
-* * Evitar la confusión de  los precios de los productos
+* Evitar la confusión de  los precios de los productos
