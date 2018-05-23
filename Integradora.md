@@ -1,4 +1,4 @@
-####•	Encuesta
+    •	Encuesta
     
     1.¿En qué fecha se inició la microempresa?
 
