@@ -1,13 +1,10 @@
 ## Metas
 
 
-* Una buena organización de los productos que ingresan a la microempresa
 
-* Mejorar el desempeño de los empleados
+	Sistematizar los productos de compra y venta de la empresa.
 
-* Otorgar un mejor servicio a los clientes
+	Desarrollar una aplicación web para dar publicidad y así mismo dar a conocer la empresa no solo a nivel comunidad si no local y así generar más ventas de productos.
 
+	Crear más publicidad para la empresa para tener más clientes.
 
-* Generar una buena comunicación entre los empleados y el dueño
-
-* Evitar la confusión de  los precios de los productos
