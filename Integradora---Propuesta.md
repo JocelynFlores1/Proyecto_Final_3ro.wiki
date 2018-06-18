@@ -8,8 +8,11 @@ Requerimientos de desarrollo
 	Software a utilizar:
 
 HTML  5
+
 NetBeans
+
 MY-SQL 5.7.17
+
 Ubuntu 9.10
 
 
