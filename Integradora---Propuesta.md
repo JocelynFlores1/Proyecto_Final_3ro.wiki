@@ -10,6 +10,8 @@ HTML  5
 NetBeans
 MY-SQL 5.7.17
 Ubuntu 9.10
+
+
 	Hardware
 
 Dos equipos de cómputo con características mínimas de:
