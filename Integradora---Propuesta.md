@@ -19,7 +19,11 @@ Ubuntu 9.10
 	Hardware
 
 Dos equipos de cómputo con características mínimas de:
+
 o	Procesador: Intel Core i7.
+
 o	Memoria: 1 GB.
+
 o	Espacio en disco: 650 MB de espacio libre en disco.
+
 Teclado y  Mouse 
