@@ -6,6 +6,7 @@ Para nuestra aplicación web se utilizará HTML se manipula para el desarrollo y
 Requerimientos de desarrollo 
 
 	Software a utilizar:
+
 HTML  5
 NetBeans
 MY-SQL 5.7.17
