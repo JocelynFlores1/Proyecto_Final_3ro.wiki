@@ -24,8 +24,13 @@ Welcome to the Proyecto_Final_3ro wiki!
 
 1. Encuesta.
 2. Antecedentes.
-3. Objetivo general.
-4. Objetivos específicos.
-5. Metas.
-6. Problemática.
-7. Solución
+3. Problemática
+4. Solución.
+5. Objetivo general.
+6. Objetivos específicos.
+7. Metas.
+8. Alcance.
+9. Limitaciones.
+10. Estudio de factibilidad.
+11. Propuesta.
+12. Conclusiones
