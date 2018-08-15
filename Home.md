@@ -19,6 +19,8 @@ Welcome to the Proyecto_Final_3ro wiki!
 10. Glosario.
 11. Firmas de revisión.
 12. Firmas de autorización.
+13. Controles.
+14. Programa de auditoria.
 
 ## Integradora
 
