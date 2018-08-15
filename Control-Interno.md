@@ -30,7 +30,7 @@ Reporte de incidencias para encontrar la solución al problema.
 Tener un sistema de respaldo para evitar la pérdida de datos.
 Comprobación del funcionamiento de los controles clave.
 
- 	* Controles de desarrollo, adquisición y mantenimiento de sistemas de información.
+#  	* Controles de desarrollo, adquisición y mantenimiento de sistemas de información.
 
 * Riesgo
 El sistema adquirido no cumpla con  la totalidad de las necesidades de la empresa
@@ -45,7 +45,7 @@ Fallas frecuentes del sistema que afectan el rendimiento del sistema.
 Corregir el sistema que ya está siendo utilizado y realizar pruebas para verificar su funcionalidad.
 Respaldar la información para evitar la pérdida de datos.
 
- 	* Controles en aplicaciones
+#  	* Controles en aplicaciones
 El control de aplicación se relaciona con los datos y transacciones que efectúa cada sistema de aplicación, con el fin de garantizar la precisión e integridad de los registros, la validez y resultado de los procesos de cada programa.
 
 * Riesgos
@@ -61,7 +61,7 @@ Registros de inicio de  sesión del sistema.
 Documentar minuciosamente cada parte y función del sistema.
 Se establecerán reglas o normas para regular el acceso a los recursos informáticos.
 
- 	* Controles específicos de ciertas tecnologías
+#  	* Controles específicos de ciertas tecnologías
 Procedimientos de selección del software del sistema, de instalación, de mantenimiento, de seguridad y control de cambios.
 * Riesgos
 Falla en el gestor de base de datos.
